@@ -3,74 +3,86 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>WanderNote — Travel Journal</title>
+    <title>Wendy WanderNote — Travel Journal</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div id="topbar">
-      <div class="logo">Wendy WanderNote</div>
-      <div class="links">
+    <header id="topbar">
+      <div class="logo">Wendy's WanderNote</div>
+      <nav class="links">
         <a class="nav-link" href="#">Home</a>
         <a class="nav-link" href="#">Destinations</a>
         <a class="nav-link" href="#">Tips</a>
         <a class="nav-link" href="#">About</a>
-      </div>
-    </div>
+      </nav>
+    </header>
 
-    <div id="hero">
-      <div class="hero-inner">
+    <section id="hero">
+      <figure class="hero-inner">
         <img
           class="hero-img"
           src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop"
           alt="Traveler overlooking mountains"
         />
+        <figcaption>Red rock mountains with open road</figcaption>
+      </figure>
+      <h1 class="headline">Stories from the road</h1>
+      <p class="sub">Notes, photos, and pocket itineraries.</p>
+    </section>
 
-        <div class="headline">Stories from the road</div>
-        <div class="sub">Notes, photos, and pocket itineraries.</div>
-      </div>
-    </div>
-
-    <div id="content">
-      <div class="left-col">
-        <div class="post card">
-          <div class="post-title">Kyoto in 48 Hours</div>
-          <div class="post-meta">May 2025 · Asia · Budget</div>
-          <img
-            class="post-img"
-            src="https://picsum.photos/id/1016/800/500"
-            alt="Kyoto trip collage"
-          />
+    <section id="content">
+      <main class="left-col">
+        <article class="post card">
+          <h2 class="post-title">Kyoto in 48 Hours</h2>
+          <time class="post-meta" datetime="2025-05"
+            >May 2025 · Asia · Budget</time
+          >
+          <figure>
+            <img
+              class="post-img"
+              src="https://picsum.photos/id/1016/800/500"
+              alt="View of mountains at sunset"
+            />
+            <figcaption>View of red rock Mountains</figcaption>
+          </figure>
           <div class="post-body">
             <p>Temple hopping, alley ramen, and morning markets.</p>
           </div>
-        </div>
-        <div class="post card">
-          <div class="post-title">Lisbon Hill Walk</div>
-          <div class="post-meta">April 2025 · Europe · Walkable</div>
-          <img
-            class="post-img"
-            src="https://picsum.photos/id/1035/800/500"
-            alt="Lisbon city view"
-          />
+        </article>
+        <article class="post card">
+          <h2 class="post-title">Lisbon Hill Walk</h2>
+          <time class="post-meta" datetime="2025-04"
+            >April 2025 · Europe · Walkable</time
+          >
+          <figure>
+            <img
+              class="post-img"
+              src="https://picsum.photos/id/1035/800/500"
+              alt="Lisbon waterfall view with rainbow and body of water"
+            />
+            <figcaption>
+              View of waterfall with rainbow and large body of water
+            </figcaption>
+          </figure>
           <div class="post-body">
             <p>Tiles, trams, and sunset at Miradouro.</p>
           </div>
-        </div>
-      </div>
-      <div class="right-col">
-        <div class="panel">
+        </article>
+      </main>
+      <aside class="right-col">
+        <header class="panel">
           <div class="panel-title">Popular Tags</div>
-          <div class="tag-list">
+          <nav class="tag-list">
             <a href="#" class="tag">streetfood</a>
             <a href="#" class="tag">itinerary</a>
             <a href="#" class="tag">budget</a>
-          </div>
-        </div>
-      </div>
-    </div>
+          </nav>
+        </header>
+      </aside>
+    </section>
 
-    <div id="bottombar">
+    <footer id="bottombar">
       <div class="copy">© 2025 WanderNote</div>
-    </div>
+    </footer>
   </body>
 </html>
